@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:38:47.867Z",
+  "generated_at": "2026-12-01T23:39:27.739Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -1937,6 +1937,19 @@
       "last_pushed_at": "2026-12-01T22:38:47.248Z",
       "language": "python",
       "lines": 42
+    },
+    "problem:2162": {
+      "kind": "problem",
+      "id": "2162",
+      "title": "Flatten, Type and Impute Nested JSON Records",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/2162",
+      "path": "problems/2162-flatten-type-and-impute-nested-json-records",
+      "first_solved_at": "2026-12-01T23:39:26.554Z",
+      "last_pushed_at": "2026-12-01T23:39:26.554Z",
+      "language": "python",
+      "lines": 104
     }
   }
 }
