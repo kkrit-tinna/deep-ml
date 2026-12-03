@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:37:48.832Z",
+  "generated_at": "2026-12-03T02:08:54.711Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -1963,6 +1963,19 @@
       "last_pushed_at": "2026-12-03T01:37:47.459Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:2620": {
+      "kind": "problem",
+      "id": "2620",
+      "title": "Build a Tiny WebText: Reddit Links With at Least 3 Karma",
+      "difficulty": "easy",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/2620",
+      "path": "problems/2620-build-a-tiny-webtext-reddit-links-with-at-least-3-karma",
+      "first_solved_at": "2026-12-03T02:08:54.071Z",
+      "last_pushed_at": "2026-12-03T02:08:54.071Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
